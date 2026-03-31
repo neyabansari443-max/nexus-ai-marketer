@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+auth/
+venv/
+.auto/
+.agent/
+.agents/
+_agent/
+_agents/
+.gemini/
+.DS_Store
+*.log
